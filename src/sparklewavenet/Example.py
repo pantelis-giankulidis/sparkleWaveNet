@@ -1,6 +1,6 @@
 from FlattenLayer import FlattenLayer
 from Linear import Linear
-from BatchNorm1d import BatchNorm1D
+from BatchNorm1D import BatchNorm1D
 from Tanh import Tanh
 from Embedding import Embedding
 from Sequential import Sequential
@@ -65,7 +65,7 @@ parameters = model.parameters()
 for p in parameters:
   p.requires_grad = True
 
-max_steps = 100000
+max_steps = 50000
 batch_size = 32
 lossi = []
 
@@ -95,7 +95,7 @@ for i in range(max_steps):
   lossi.append(loss.log10().item())
 
 plt.plot(torch.tensor(lossi).view(-1, 1000).mean(1))
-plt.show()
+#plt.show()
 
 
 # Evaluate the model on the validation and test set
@@ -126,4 +126,4 @@ for _ in range(20):
       if ix == 0:
         break
     
-    print(''.join(itos[i] for i in out))
+    print(''.join(itos[i] for i in out)) # decode and print the generated word
