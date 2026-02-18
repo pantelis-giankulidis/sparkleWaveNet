@@ -1,6 +1,6 @@
 [project]
 name = "sparklewavenet"
-version = "0.1.0"
+version = "0.2.0"
 description = ""
 authors = [
     {name = "pandelis-giankulidis",email = "pantelis.giankoulidis+1@gmail.com"}
